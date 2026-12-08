@@ -4,7 +4,7 @@
   
 ## 🚀 About Me             
   
-💻 Frontend Engineer passionate about building scalable Web & Mobile Applications  
+💻 Frontend Engineer passionate about building scalable Web & Mobile Applications   
 ⚡ Focused on performance, clean architecture & maintainable code     
 📦 Experienced in developing CRM, ERP, LMS and Booking Systems  
 🔌 Interested in Backend Architecture, APIs and Real-time Applications  
